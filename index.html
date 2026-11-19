@@ -169,6 +169,7 @@ h2 em{color:var(--acid)}
 .intents{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
 .intents button{border:1.5px solid var(--line2);background:none;color:var(--bone);font:600 14px var(--fd);padding:10px 16px;border-radius:999px;cursor:pointer;transition:all .2s}
 .intents button.on{background:var(--clay);border-color:var(--clay);color:var(--ink)}
+.avail{font-size:14px;line-height:1.5;color:var(--mute);margin:-4px 0 18px;font-family:var(--fd)}
 textarea,input.f{width:100%;background:var(--ink2);border:1px solid var(--line2);border-radius:16px;color:var(--bone);font:400 16px var(--fd);padding:14px 16px;outline:none;resize:vertical}
 textarea:focus,input.f:focus{border-color:var(--acid)}
 input.f{margin-bottom:10px}
@@ -441,6 +442,7 @@ html{overflow-x:clip}
  <div class="sign">
   <div>
    <div class="intents" id="intents"><button data-i="hire" class="on">Hire me (remote)</button><button data-i="build">Build together</button><button data-i="speak">Speak at your event</button><button data-i="gm">Just gm</button></div>
+   <div class="avail">Open to remote roles at web3, AI, fintech and dev-tools startups: DevRel, community, growth, ecosystem and partnerships. Available now.</div>
    <input class="f" id="from" placeholder="Your name and where you're writing from" aria-label="Your name">
    <textarea id="msg" rows="5" placeholder="What are we doing together?" aria-label="Your message"></textarea>
    <div class="socials">
@@ -530,8 +532,8 @@ const B=[
  {t:'Making Web3 Make Sense',k:'writing',y:'',d:'Long-running writing series that takes one Web3 idea at a time and says it in plain words. Plus 7 Days of AI and Encrypt*d Conversations.',c:['365-day series','plain language'],
   x:['365 Days of Making Web3 Make Sense','7 Days of AI','Encrypt*d Conversations'],l:[['Read on Paragraph','https://paragraph.com/@therealejc'],['X','https://x.com/The_Real_EJC']]},
  {t:'Vybecoderz',k:'social media & content intern',y:'Jul–Dec 2025',d:'Social Media and Content Creator intern: educational and campaign content for technical audiences, and distribution across channels.',c:['content','6 months'],x:['Social Media & Content Creator Intern, July to December 2025','Educational and campaign content for developers','Distribution across channels']},
- {t:'PoulCheck',k:'startup · CTO',y:'',d:'Co-founder and CTO. A WhatsApp-first screening service for Nigerian poultry farmers, running on our own screening model in production, built on the WhatsApp Cloud API.',c:['co-founder','CTO','own model in prod'],
-  x:['Own screening model in production','WhatsApp Cloud API + webhooks','Security-audited backend'],l:[['poulcheck.xyz','https://poulcheck.xyz']]},
+ {t:'PoulCheck',k:'startup · CTO',y:'',d:'Co-founder and CTO. A WhatsApp-first screening service for Nigerian poultry farmers: send a droppings photo, get a flock risk assessment, running on our own screening model in production.',c:['co-founder','CTO','own model in prod','vet-reviewed tier'],
+  x:['Own screening model in production, live since September 2026','Deep Dive tier reviewed by a VCN-licensed vet','Every farmer photo and vet verdict stored before any model call','WhatsApp Cloud API + webhooks','Security-audited backend'],l:[['poulcheck.xyz','https://poulcheck.xyz']]},
  {t:'Soulbound Africa',k:'research',y:'',d:'A 62-page research report on verifiable credentials for Africa: how certificates, IDs and records could be held by people themselves and checked by anyone.',c:['62 pages','W3C VC 2.0','SD-JWT'],
   x:['W3C VC 2.0 + OpenID4VCI','Selective disclosure with SD-JWT','did:web issuers, attestations on L2']},
  {t:'First Class',k:'education',y:'2022–2026',d:'Started a B.Sc. in Human Physiology at Delta State University, Abraka in 2022 and finished with First Class honours. Studying the most complex system there is taught me how to explain hard things to people without the vocabulary.',c:['First Class','Human Physiology','2022–2026'],
@@ -541,7 +543,9 @@ const B=[
  {t:'RugRadar',k:'safety tool',y:'Oct 2026',d:'Paste a token, link or the "gem" message from the group chat and get a straight answer before you buy. Rules decide, models only explain, and a test sale checks if you can actually get out.',c:['64 networks','8 languages','MCP Registry'],
   x:['Simulated buy-and-sell on EVM and TON','Hand-written verdicts in 8 languages','Telegram bot with alerts','Listed on the official MCP Registry','WetinSign: plain English and Pidgin decoding of approvals and signature requests, with wallet-drainer flags (Devcenter Hacktober)'],l:[['Try it','https://rugradar-dun.vercel.app'],['GitHub','https://github.com/Darkjay123/rugradar'],['Telegram bot','https://t.me/RugRadar101bot'],['WetinSign on GitHub','https://github.com/Darkjay123/wetinsign']]},
  {t:'Hackathon sprint',k:'builds',y:'Sep–Oct 2026',d:'A run of builds aimed at real people: Ponzi-pitch warnings, remittance comparisons, and voice bookkeeping for cash traders.',c:['ShineEye','SendHome','VoiceLedger'],
-  x:['ShineEye: Ponzi warning signs with the money maths','SendHome: which transfer actually delivers the most','VoiceLedger: speak a sale, get clean books','AI Church OS: offline sermon transcription','nigeria-web3-pulse: scheduled harvests of Nigerian Web3 events in one place'],l:[['ShineEye','https://github.com/Darkjay123/shineeye'],['SendHome','https://github.com/Darkjay123/sendhome'],['VoiceLedger','https://github.com/Darkjay123/voiceledger'],['nigeria-web3-pulse','https://github.com/Darkjay123/nigeria-web3-pulse']]}
+  x:['ShineEye: Ponzi warning signs with the money maths','SendHome: which transfer actually delivers the most','VoiceLedger: speak a sale, get clean books','AI Church OS: offline sermon transcription','nigeria-web3-pulse: scheduled harvests of Nigerian Web3 events in one place','cmc-naira-radar: NGN-first crypto market brief with WhatsApp-ready alerts, built on the CoinMarketCap API'],l:[['ShineEye','https://github.com/Darkjay123/shineeye'],['SendHome','https://github.com/Darkjay123/sendhome'],['VoiceLedger','https://github.com/Darkjay123/voiceledger'],['nigeria-web3-pulse','https://github.com/Darkjay123/nigeria-web3-pulse']]},
+ {t:'Pajo',k:'startup · founder',y:'2026 →',d:'An offline-first AI church OS I am building solo: Pajo records the live-stream feed, archives the service and turns the sermon into a clean, tagged record. Built in Rust and Tauri so it works where internet is not a given.',c:['Rust · Tauri','offline-first','v0.1.89'],
+  x:['Records the same live-stream feed the service streams and archives from','Transcribes and edits the sermon, tags the gospel songs from its own lyrics bank','Live weekly pilots in Delta State churches','Ships as a Windows installer, updated through its own release channel'],l:[['pajo-ai.vercel.app','https://pajo-ai.vercel.app'],['Downloads','https://github.com/Darkjay123/pajo-releases']]}
 ];
 const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
 async function buildChain(){let prev='0'.repeat(64);
@@ -598,10 +602,10 @@ $('#terms').innerHTML=TERMS.map((t,i)=>`<button role="tab" data-hover>${esc(t[0]
 $$('#terms button').forEach((b,i)=>b.onclick=()=>showTerm(i));
 
 /* ---------- wallet ---------- */
-const TOK=[['CTO','#c8ff3e','PoulCheck','co-founder & CTO','1.00','active'],['FNDR','#ff6a2b','NextChain','founder','200+','onboarded'],['FHNX','#7cc7ff','Fhenix Nigeria','co-founder','1.00','active'],['AMB','#efe7da','Fhenix · Zo · Trust Wallet','former ambassador','3','past roles'],['INK','#d7a7ff','Writing','Paragraph, X, LinkedIn','365','day series'],['LANG','#ffd23e','English · French · Pidgin','C2 · B2 · native','3','languages']];
+const TOK=[['CTO','#c8ff3e','PoulCheck','co-founder & CTO','1.00','active'],['PJO','#9fe870','Pajo','founder','0.1.89','shipping'],['FNDR','#ff6a2b','NextChain','founder','200+','onboarded'],['FHNX','#7cc7ff','Fhenix Nigeria','co-founder','1.00','active'],['AMB','#efe7da','Fhenix · Zo · Trust Wallet','former ambassador','3','past roles'],['INK','#d7a7ff','Writing','Paragraph, X, LinkedIn','365','day series'],['LANG','#ffd23e','English · French · Pidgin','C2 · B2 · native','3','languages']];
 $('#toks').innerHTML=TOK.map(t=>`<div class="tok"><div class="ic" style="background:${t[1]}">${t[0]}</div><div><b>${esc(t[2])}</b><small>${esc(t[3])}</small></div><div class="r">${esc(t[4])}<small>${esc(t[5])}</small></div></div>`).join('');
 $('#addr').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText('0x487Ad126E27B74AAE4faE11b72c240fd5a5283E4');toast('ETH address copied. gm 🫡')};
-const STATS=[['repos','—','public repos on GitHub',1],['push','—','since my last push',1],['200+','','people onboarded into Web3'],['64','','networks RugRadar checks'],['8','','languages, hand-written'],['62','','pages of VC research']];
+const STATS=[['repos','—','public repos on GitHub',1],['push','—','since my last push',1],['200+','','people onboarded into Web3'],['64','','networks RugRadar checks'],['8','','languages, hand-written'],['62','','pages of VC research'],['3','','years building AI products']];
 $('#stats').innerHTML=STATS.map(s=>`<div class="stat${s[3]?' live':''}" id="s_${s[0].replace(/\W/g,'')}"><b>${s[3]?s[1]:s[0]}</b><span>${s[2]}</span></div>`).join('');
 function ago(d){const s=(Date.now()-new Date(d))/1000;return s<3600?Math.max(1,s/60|0)+'m':s<86400?(s/3600|0)+'h':(s/86400|0)+'d'}
 function count(el,to){if(RM){el.textContent=to;return}let v=0;const st=performance.now();const f=n=>{const p=Math.min(1,(n-st)/1100);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -634,7 +638,7 @@ const out=$('#out');let hist=[],hi=0;
 function say(h,c){const d=document.createElement('div');if(c)d.className=c;d.innerHTML=h;out.appendChild(d);out.scrollTop=out.scrollHeight}
 const CMD={
  help:()=>say('<span class="m">commands:</span> whoami · ls · open &lt;block&gt; · decode &lt;term&gt; · mode dev|plain · lang &lt;code&gt; · tour · videos · hire · socials · gm · clear · exit'),
- whoami:()=>say('John Enechukwu (EJC). Web3 educator and builder from Africa. Web3 is home base, AI is what I build with, Africa is the market. Founder of NextChain, co-founder and CTO of PoulCheck.'),
+ whoami:()=>say('John Enechukwu (EJC). Web3 educator and builder from Africa. Web3 is home base, AI is what I build with, Africa is the market. Founder of NextChain, co-founder and CTO of PoulCheck, and building Pajo.'),
  ls:()=>say(B.map((b,i)=>`<span class="c">#${String(i).padStart(3,'0')}</span> ${esc(b.t)}`).join('<br>')),
  open:a=>{const q=(a||'').toLowerCase();const i=B.findIndex((b,j)=>String(j)===q||b.t.toLowerCase().includes(q));if(!q||i<0)return say('usage: open rugradar  (or a block number)','e');closeTerm();inspect(i)},
  decode:a=>{const q=(a||'').toLowerCase();const i=TERMS.findIndex(t=>t[0].toLowerCase().includes(q));if(!q||i<0)return say('try: decode honeypot','e');closeTerm();location.hash='decode';setTimeout(()=>showTerm(i),500)},
